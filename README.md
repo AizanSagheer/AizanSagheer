@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-- Senior Flutter Engineer with **5+ years** of production experience  
+- Senior Flutter Engineer with **6+ years** of production experience  
 - Full-Stack AI Developer (**Python, FastAPI, ML pipelines**)  
 - Building **high-performance mobile apps** at scale  
 - Expertise in **real-time systems**, background services & optimisation  
